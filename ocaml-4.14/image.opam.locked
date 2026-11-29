@@ -1,0 +1,42 @@
+opam-version: "2.0"
+name: "image"
+version: "~dev"
+synopsis: "OPAM packages installed in the formalsec/ocaml-4.14 image"
+depends: [
+  "astring" {= "0.8.5"}
+  "base" {= "v0.16.5"}
+  "base-bigarray" {= "base"}
+  "base-threads" {= "base"}
+  "base-unix" {= "base"}
+  "camlp-streams" {= "5.0.1"}
+  "cmdliner" {= "2.1.2"}
+  "csexp" {= "1.5.2"}
+  "dune" {= "3.23.1"}
+  "dune-build-info" {= "3.23.1"}
+  "dune-configurator" {= "3.23.1"}
+  "either" {= "1.0.0"}
+  "fix" {= "20261126"}
+  "fpath" {= "0.7.3"}
+  "menhir" {= "20260209"}
+  "menhirCST" {= "20260209"}
+  "menhirGLR" {= "20260209"}
+  "menhirLib" {= "20260209"}
+  "menhirSdk" {= "20260209"}
+  "ocaml" {= "4.14.3"}
+  "ocaml-config" {= "2"}
+  "ocaml-option-flambda" {= "1"}
+  "ocaml-variants" {= "4.14.3+options"}
+  "ocaml-version" {= "4.1.6"}
+  "ocamlbuild" {= "0.16.1"}
+  "ocamlfind" {= "1.9.8"}
+  "ocamlformat" {= "0.30.0"}
+  "ocamlformat-lib" {= "0.30.0"}
+  "ocp-indent" {= "1.10.0"}
+  "re" {= "1.14.0"}
+  "sexplib0" {= "v0.16.0"}
+  "stdio" {= "v0.16.0"}
+  "topkg" {= "1.1.1"}
+  "uucp" {= "18.0.0"}
+  "uuseg" {= "18.0.0"}
+  "uutf" {= "1.0.4"}
+]

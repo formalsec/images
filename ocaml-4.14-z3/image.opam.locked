@@ -1,0 +1,21 @@
+opam-version: "2.0"
+name: "image"
+version: "~dev"
+synopsis: "OPAM packages installed in the formalsec/ocaml-4.14-z3 image"
+depends: [
+  "base-bigarray" {= "base"}
+  "base-threads" {= "base"}
+  "base-unix" {= "base"}
+  "conf-c++" {= "1.0"}
+  "conf-gmp" {= "5"}
+  "conf-pkg-config" {= "5"}
+  "conf-python-3" {= "14.0.0"}
+  "dune" {= "3.23.1"}
+  "ocaml" {= "4.14.3"}
+  "ocaml-config" {= "2"}
+  "ocaml-option-flambda" {= "1"}
+  "ocaml-variants" {= "4.14.3+options"}
+  "ocamlfind" {= "1.9.8"}
+  "z3" {= "5.1.0"}
+  "zarith" {= "1.14"}
+]

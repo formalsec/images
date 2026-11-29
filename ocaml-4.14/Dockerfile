@@ -11,8 +11,9 @@ ENV CAML_LD_LIBRARY_PATH="/root/.opam/4.14/lib/stublibs"
 ENV OPAMCONFIRMLEVEL=unsafe-yes
 ENV PATH="/root/.opam/4.14/bin:${PATH}"
 
-# Pre-install Dune and ocamlformat
-RUN opam install dune ocamlformat -y
+# Pre-install Dune and ocamlformat from the lockfile
+COPY image.opam image.opam.locked /opt/opam/
+RUN opam install --deps-only --locked /opt/opam/image.opam
 
 ENTRYPOINT [ "/usr/local/bin/entrypoint.sh" ]
 CMD [ "bash" ]

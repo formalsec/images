@@ -1,0 +1,7 @@
+opam-version: "2.0"
+synopsis: "OPAM packages installed in the formalsec/ocaml-4.14-z3 image"
+depends: [
+  "ocaml" {= "4.14.3"}
+  "dune" {= "3.23.1"}
+  "z3" {= "5.1.0"}
+]
